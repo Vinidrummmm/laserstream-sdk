@@ -21,7 +21,7 @@ futures-util = { version = "0.3", features = ["sink"] }
 futures-channel = "0.3"
 futures = "0.3"
 async-stream = "0.3"
-rand = "0.8"
+rand = "0.9"
 url = "2.5"
 tracing = "0.1"
 tracing-subscriber = { version = "0.3", features = ["env-filter"] }
